@@ -1,0 +1,97 @@
+:root {
+  color-scheme: light;
+  --bg: #f2f4f7;
+  --card: #ffffff;
+  --text: #1b2430;
+  --muted: #5d6b82;
+  --accent: #0f4c81;
+  --accent-hover: #0b3e69;
+  --border: #d9e1eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top left, #e9eff8, var(--bg));
+  color: var(--text);
+}
+
+.container {
+  width: min(760px, 95vw);
+  margin: 2rem auto 3rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+}
+
+.subtle {
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 8px 18px rgba(9, 30, 66, 0.07);
+}
+
+form {
+  display: grid;
+  gap: 0.65rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+input,
+select {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 0.6rem 0.7rem;
+  width: 100%;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 0.7rem 0.95rem;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--accent-hover);
+}
+
+pre {
+  background: #0f1720;
+  color: #d8e1ee;
+  border-radius: 10px;
+  padding: 0.75rem;
+  min-height: 120px;
+  overflow: auto;
+}

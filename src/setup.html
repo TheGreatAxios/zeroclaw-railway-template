@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZeroClaw Setup</title>
+    <link rel="stylesheet" href="/setup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>ZeroClaw Railway Setup</h1>
+      <p class="subtle">Authenticate first, then run setup to configure your ZeroClaw gateway.</p>
+
+      <section class="card" id="auth-card">
+        <h2>1) Unlock Setup</h2>
+        <form id="auth-form">
+          <label for="password">Setup Password</label>
+          <input id="password" name="password" type="password" required />
+          <button type="submit">Unlock</button>
+        </form>
+      </section>
+
+      <section class="card" id="run-card">
+        <h2>2) Configure ZeroClaw</h2>
+        <form id="setup-form">
+          <label for="provider">Provider</label>
+          <select id="provider" name="provider" required>
+            <option value="">Select provider...</option>
+            <option value="openrouter">OpenRouter</option>
+            <option value="openai">OpenAI</option>
+            <option value="anthropic">Anthropic</option>
+            <option value="ollama">Ollama</option>
+            <option value="groq">Groq</option>
+            <option value="google">Google</option>
+          </select>
+
+          <label for="apiKey">API Key</label>
+          <input id="apiKey" name="apiKey" type="password" required />
+
+          <label for="model">Model (optional)</label>
+          <input id="model" name="model" type="text" placeholder="e.g. anthropic/claude-sonnet-4" />
+
+          <label for="workspace">Workspace (optional)</label>
+          <input id="workspace" name="workspace" type="text" placeholder="/data/workspace" />
+
+          <button type="submit">Run Setup</button>
+        </form>
+      </section>
+
+      <section class="card" id="status-card">
+        <h2>Status</h2>
+        <pre id="status">Loading...</pre>
+      </section>
+    </main>
+    <script src="/setup.js" defer></script>
+  </body>
+</html>
